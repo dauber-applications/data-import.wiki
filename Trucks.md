@@ -102,7 +102,7 @@ e.g. '(38.400082, -98.620217)'
 *Update supported*  
 If supplied, will specify the fleets the truck is assigned to. If not specified, this truck will automatically be assigned to the truck's owning fleet.
 
-e.g. 'Test Fleet 1, Test Fleet 2'
+e.g. 'Test Fleet 1,Test Fleet 2'
 
 **Tags** (optional)  
 *Update supported*  
