@@ -301,3 +301,8 @@ The dump cost rate unit type for the job. Must also be provided with 'Dump Bill 
 - Tons
 - Cubic Yards
 - Loads
+
+
+**Paused**  
+*Update supported*  
+If set to 'Yes', the Auto Start Date will be ignored and require manual starting. Any other value will cause the imported order to start according to the Auto Start Date field.
