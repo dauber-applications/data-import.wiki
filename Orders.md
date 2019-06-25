@@ -62,6 +62,10 @@ If the provider specified by the 'Provider Name' has not been used before, the p
 *No update supported*  
 The number required to be shown by the driver at the point of pickup in order to load the material/product from the provider. Often referred to as a demand number.
 
+**Require Ticket Information**
+*No update supported*  
+If set to 'Yes', drivers will be required to enter the ticket information in the driver flow.
+
 **Unit Type** (required)  
 The unit type the material or product on the job is sold by.
 
