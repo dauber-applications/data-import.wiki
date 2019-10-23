@@ -1,1 +1,1 @@
-View each individual page for detailed documentation on how to format CSV or excel file imports.
+View each individual page for detailed documentation on how to format CSV or excel file imports. View the individual data import guides by choosing the related page on the right.
