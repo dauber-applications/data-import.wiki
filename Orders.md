@@ -6,6 +6,11 @@ Order Import Format
 
 Your internal tracking value used to refer to the job. This is commonly your purchase order number.
 
+**External Reference**
+*No update supported*
+
+External reference for reconciliation with another system.
+
 **Material** (required)  
 *No update supported*  
 A valid value from the following list of materials
