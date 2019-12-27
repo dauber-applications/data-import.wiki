@@ -39,9 +39,11 @@ A valid value from the following list of materials
 - Rip Rap [3x5]
 - Rip Rap [6"+]
 - Sand
+- Sealcoat
 - Select Fill
 - Top Soil
 - Trash
+- Wetbatch Concrete
 
 **Product Description** (required)  
 *Update supported*  
