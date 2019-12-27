@@ -102,6 +102,7 @@ eg. 'Tandem Super,Trailer End Dump'
 - Tandem Quad
 - Tandem Super
 - Tandem Triple
+- Tandem w/ Trailer
 - Trailer Aluminum
 - Trailer End Dump
 - Trailer Belly Dump
