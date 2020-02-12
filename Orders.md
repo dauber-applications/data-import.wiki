@@ -74,7 +74,7 @@ The number required to be shown by the driver at the point of pickup in order to
 If set to 'Yes', drivers will be required to enter the ticket information in the driver flow.
 
 **Unit Type** (required)  
-The unit type the material or product on the job is sold by.
+The unit type the material or product on the job is sold by. If 'Require Ticket Information' is set to 'Yes', then 'Cubic Yards' or 'Tons' are the only valid options.
 
 - Cubic Yards
 - Tons
