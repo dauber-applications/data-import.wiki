@@ -73,6 +73,18 @@ The number required to be shown by the driver at the point of pickup in order to
 *No update supported*  
 If set to 'Yes', drivers will be required to enter the ticket information in the driver flow.
 
+**Require Ticket Photo**
+*No update supported*  
+If set to 'Yes', drivers will be required to take a photo of the ticket after loading at pickup, and 'Require Ticket Information' must also be set to 'Yes'.
+
+**Require Delivery Photo**
+*No update supported*  
+If set to 'Yes', drivers will be required to take a photo after unloading at drop-off.
+
+**Require Approval**
+*No update supported*  
+If set to 'Yes', orders will require that all completed job loads be manually approved or rejected by the Site Operator.
+
 **Unit Type** (required)  
 The unit type the material or product on the job is sold by. If 'Require Ticket Information' is set to 'Yes', then 'Cubic Yards' or 'Tons' are the only valid options.
 
