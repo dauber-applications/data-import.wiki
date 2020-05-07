@@ -141,7 +141,7 @@ The date that all work on the job must be stopped. If you don't set this value, 
 
 **Auto Start Date**  
 *Update supported*  
-The date and time when the job should automatically started. If not specified, the order must be manually started through the administration website.
+The date and time when the job should automatically started. If not specified and 'Paused' is not set to 'Yes', then the order will auto-start according to the 'Start Date'. If that value is in the past, the order will start immediately.
 
 **Pickup Location Name** (required)  
 *Update supported*  
