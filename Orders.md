@@ -148,59 +148,59 @@ The date and time when the job should automatically started. If not specified an
 The name of the pickup location.
 
 **Pickup Radius**  
-*No update supported*  
+*Update supported*  
 If not specified, the radius around the pickup location is set to 402 meters (1/4 of a mile). If specified, the radius of the pickup location will be set to this value in meters.
 
 **Pickup GPS** (required)  
-*No update supported*  
+*Update supported*  
 The pickup location's GPS coordinates.
 
 eg. (30.26715, -97.743)
 
 **Pickup Address** (required)  
-*No update supported*  
+*Update supported*  
 The pickup location's address.
 
 **Pickup City** (required)  
-*No update supported*  
+*Update supported*  
 This pickup location's city.
 
 **Pickup State** (required)  
-*No update supported*  
+*Update supported*  
 The pickup location's state.
 
 **Pickup Zip** (required)  
-*No update supported*  
+*Update supported*  
 The pickup location's zip.
 
 **Drop-off Location Name** (required)  
-*No update supported*  
+*Update supported*  
 The name of the drop-off location.
 
 **Drop-off Radius**  
-*No update supported*  
+*Update supported*  
 If not specified, the radius around the drop-off location is set to 402 meters (1/4 of a mile). If specified, the radius of the drop-off location will be set to this value in meters.
 
 **Drop-off GPS** (required)  
-*No update supported*  
+*Update supported*  
 The drop-off location's GPS coordinates.
 
 eg. (30.26715, -97.743)
 
 **Drop-off Address** (required)  
-*No update supported*  
+*Update supported*  
 The drop-off location's address.
 
 **Drop-off City** (required)  
-*No update supported*  
+*Update supported*  
 This drop-off location's city.
 
 **Drop-off State** (required)  
-*No update supported*  
+*Update supported*  
 The drop-off location's state.
 
 **Drop-off Zip** (required)  
-*No update supported*  
+*Update supported*  
 The drop-off location's zip.
 
 **Haul Type** (required)  
