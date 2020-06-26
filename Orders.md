@@ -326,6 +326,9 @@ The dump cost rate unit type for the job. Must also be provided with 'Dump Bill 
 - Cubic Yards
 - Loads
 
+**Is Template**
+*Update not supported*
+If set to 'Yes', the order will be marked as a template and be automatically cancelled. Any other value will cause the import order to not be a template.
 
 **Paused**  
 *Update supported*  
