@@ -73,6 +73,10 @@ The number required to be shown by the driver at the point of pickup in order to
 *No update supported*  
 If set to 'Yes', drivers will be required to enter the ticket information in the driver flow.
 
+**Ticket Entry Location**
+*No update supported*
+If set to Pickup, the driver will be asked for ticket information after loading. If set to Drop-off, the driver will be asked for ticket information after unloading.
+
 **Require Ticket Photo**
 *No update supported*  
 If set to 'Yes', drivers will be required to take a photo of the ticket after loading at pickup, and 'Require Ticket Information' must also be set to 'Yes'.
