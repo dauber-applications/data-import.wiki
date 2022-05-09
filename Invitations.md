@@ -1,4 +1,4 @@
-Order Import Format
+Invitation Import Format
 ---
 
 **Name** (required)  
